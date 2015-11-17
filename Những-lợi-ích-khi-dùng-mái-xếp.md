@@ -1,0 +1,7 @@
+[mai xep](http://maixepletho.com/san-pham/mai-xep.2.0.html) lê thọ xin gửi lời chúc sức khỏe đến bà con và lời mời sử dụng dịch vụ làm mai xep tại lê thọ. Tại mái xếp lê thọ chúng tôi làm mái xếp giá cả cạnh tranh nhất. Mức chi phí đầu tư cho mái xếp không cao và mái xếp mang lại nhiều lợi ích đáng kể.
+
+Cơ sở mái xếp lê thọ là một trong cơ sở uy tín trong thiết kế, thi công mái xếp ở tphcm và các tỉnh lân cận. Cung cấp : mái xếp, mái xếp di động, mái che,mai xep san thuong... cho những ai có nhu cầu làm mái xếp.
+![](http://maixepletho.com/images/product/origin/2_1439824318_mai-xep-ho-chi-minh.jpg)
+[mai xep ho boi](http://maixepletho.com/mai-xep-ho-boi-223.html) vì nhu cầu tập thể dục, thể thao trong đời sống để tăng cường sức khỏe là điều rất cần thiết. Tuy nhiên việc đi bơi giữa thời tiết nắng gắt sẽ làm cho nhiều người lo ngại đặc biệt là phụ nữ, trẻ em,...Vì thế để đảm bảo hồ bơi của bạn có được lượng khách ổn định dù mưa hay nắng thì yêu cầu một mái xếp đẹp cho hồ bơi là điều khá cần thiết.
+
+Đây chỉ là một trong những lợi ích của mái xếp trong đời sống bà con. Hiện nay có nhiều loại mái xếp tuy nhiên chất lượng kém nên bà con nên đến cơ sở mái xếp lê thọ mua mái xếp chất lượng tốt để bà con tiết kiệm chi phí không phải thay mới sửa chữa nhiều.
