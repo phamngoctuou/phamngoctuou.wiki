@@ -1,0 +1,10 @@
+Trong các loại hình quảng cáo nêu trên thì loại [bang hieu quang cao](http://oohvietnam.vn/) ngày nay đang được ưa chuộng, nhất là loại biển chạy chữ điện tử Led (hay còn gọi là bảng led ma trận, bảng Led quang báo). Mặc dù chi phí đầu tư ban đầu cho bảng hiệu quảng cáo thông minh này là cao hơn so với các loại biển quảng cáo khác, tuy nhiên xét về quá trình thực hiện cả chiến dịch quảng cáo này thì nó lợi kinh tế hơn.
+
+Mô tả vắn tắt về dịch vụ:
+Chúng tôi cung cấp dịch vụ thiết kế bảng hiệu quảng cáo dựa trên ý tưởng của khách hàng và chi phí khách hàng đưa ra để có những phương án tốt nhất, mang lại hiệu quả kinh tế cao như sử dụng mặt dựng alu, [thi cong alu](http://oohvietnam.vn/tin-tuc/thi-cong-alu-gia-tot.html), ốp nhôm Aluminium cho mặt tiền.
+
+Với nhiều năm kinh nghiệm trong lĩnh vực làm bảng hiệu quảng cáo, mang đến nhưng mẫu thiết kế đẹp nhất, luôn bắt kịp với nhịp phát triển của thời đại. Chúng tôi luôn cố gắng làm ra các sản phẩm về bảng hiệu, hộp đèn, chữ nổi,… đẹp nhất mang đến sự tin tưởng và hài lòng cho khách hàng. Thay mặt công ty xin chân thành cảm ơn sự tin tưởng và hợp tác của quý khách trong suốt thời gian qua. Kính chúc quý khách sức khoẻ, thành công trong công việc và cuộc sống.
+
+Dịch vụ thi công lắp [bang hieu](http://oohvietnam.vn/), lắp bảng hiệu giá rẻ, bảng hiệu alu, bảng hiệu đèn led… ra đời nhằm phục vụ các nhu cầu của các đơn vị cá nhân. Và những dịch vụ làm bảng hiệu này cũng vô cùng đắt khách bởi ngày một nhiều các hình thức làm biển quảng cáo, biển hiệu mới ra đời và cạnh tranh nhau vô cùng khốc liệt.
+
+[bảng hiệu alu](http://oohvietnam.vn/) luôn có nhiều ưu điểm nổi trội sẽ khiến bạn hài lòng trong nhiều năm sử dụng. Hiện nay bảng hiệu alu rất được ưa chuộng trên thị trường bởi những giá trị thẩm mỹ và giá trị sử dụng lâu dài của nó. Vì chất lượng của bảng hiệu alu rất cao nên giá thành nhiều nơi cũng không ổn định nhưng công ty chúng tôi cam kết sẽ lấy với giá tốt nhất và uy tín nhất hiện nay. Rất hân hạnh được phục vụ quý khách.
