@@ -1,0 +1,9 @@
+Thiết kế vườn trên sân thượng đẹp cho nhà phố thêm xanh mát thoải mái sẽ giúp các gia đình có không gian ngoại thất đẹp, tạo nơi vui chơi cho con trẻ hoặc nơi nghỉ ngơi cho người lớn.
+
+sân thượng là tầng cao nhất của ngôi nhà, do đó ánh nắng mà sân thượng nhận hàng ngày rất cao so với những nơi khác ngôi nhà, việc tạo một không gian sân vườn trên sân thượng sẽ rất lý tưởng nhất đối với những ngôi nhà diện tích khiêm tốn. Để tạo không gian sân thượng sân vườn đẹp, gia chủ có thể làm hồ nước, tạo cảnh quan đồng thời lắp đặt [mai xep san thuong](maixepletho.com/san-pham/mai-xep-san-thuong.10.0.html), hoặc loại [mái xếp tầng thượng](maixepletho.com/san-pham/mai-xep-san-thuong.10.0.html) điều này sẽ giúp đẹp cho sân thượng đẹp hơn và là phương pháp giải nhiệt khá hiệu quả cho ngôi nhà đặc biệt là sân thượng.
+
+Với vài chiếc ghế đá, một vài trụ đèn, hàng rào có dây leo, bộ bàn ghế ngồi uống trà…, gia chủ có thể biến sân thượng của ngôi nhà thành một công viên thu nhỏ đầy sinh động.
+
+Những khoảng xanh mát với tre, trúc, cỏ dại… được thiết kế ở một góc sân thượng cũng sẽ đem lại vẻ đẹp tươi mát cho ngôi nhà của bạn.
+Thay vì để phơi quần áo, cất các vật dụng không cần đến, gia chủ có thể tạo khoảng sân vườn xanh mát, thêm vào bộ bàn ghế uống trà sẽ tạo nên không gian tuyệt vời để mời khách khứa, bạn bè.
+Gia chủ cần bố trí [mai xep](http://maixepletho.com/san-pham/mai-xep.2.0.html) che làm sao để đủ khoảng không mát mẻ để tập thể dục hoặc lối đi lại, chỗ ngồi nghỉ. Đôi khi chỉ cần một khoảng nhỏ trồng cây nền, điểm xuyết vài mảng hoa, còn lại bố trí chỗ ngồi, bạn vẫn có thể tạo nên góc thiên nhiên tuyệt vời cho ngôi nhà của mình.
